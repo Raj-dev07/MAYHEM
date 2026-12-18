@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta
+      name="viewport"
+      content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover"
+    />
+    <meta name="theme-color" content="#0b1119" />
+    <link rel="icon" href="data:," />
+    <title>PROJECT MAYHEM</title>
+  </head>
+  <body style="margin: 0; background: #09101a">
+    <canvas id="world"></canvas>
+    <div id="ui"></div>
+    <div
+      id="loading"
+      style="
+        position: fixed;
+        inset: 0;
+        color: #ffdf26;
+        background: #09101a;
+        display: grid;
+        place-content: center;
+        font: bold 15px monospace;
+        letter-spacing: 4px;
+        text-align: center;
+      "
+    >
+      PROJECT MAYHEM
+      <div class="loadbar"></div>
+    </div>
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>
